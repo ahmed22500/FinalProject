@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="../assest/images/Nutricion-icon.png" type="image/x-icon" />
+    <title>Settings — NutriCenter</title>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="../assest/css/main.css" />
+</head>
+<body>
+    <div class="container">
+   <aside class="side-nav" id="side-nav">
+           <div class="logo">
+             <h2>NutriCenter</h2>
+           </div>
+     <div class="sidebar">
+            <a href="home.html">
+              <span class="material-symbols-outlined">home</span>
+              <h3>Home</h3>
+           </a>
+           <a href="track-calories.html">
+            <span class="material-symbols-outlined">vital_signs</span>
+            <h3>Track Calories</h3>
+           </a>
+           <a href="myplan.html">
+            <span class="material-symbols-outlined">assignment</span>
+            <h3>My Plan</h3>
+           </a>
+            <a href="plan-sport.html">
+            <span class="material-symbols-outlined">fitness_center</span>
+            <h3>Plan Sport</h3>
+           </a>
+            <a href="message.html">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <h3>Reports</h3>
+           </a>
+            <a href="settings.html" class="active">
+             <span class="material-symbols-outlined">settings</span>
+            <h3>Settings</h3>
+           </a>
+           <a href="../index.html" class="back">
+            <span class="material-symbols-outlined">west</span>
+            <h4>Back to Landing</h4>
+           </a>
+     </div>
+   </aside>
+   <div class="layout-content">
+   <button type="button" class="nav-overlay" id="nav-overlay" aria-hidden="true" aria-label="Close menu"></button>
+   <header class="mobile-topbar">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="side-nav" aria-label="Open menu">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+      <span class="mobile-topbar__title">NutriCenter</span>
+   </header>
+   <main>
+    <div class="titel">
+      <h2>Profile settings</h2>
+      <p>Update your information and track your weight goals.</p>
+    </div>
+
+    <section class="settings-profile card">
+      <div class="settings-profile__top">
+        <div class="avatar-edit">
+          <img id="profile-avatar" class="avatar-edit__img" alt="Profile photo" />
+          <label class="avatar-edit__btn" for="profile-photo">
+            <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+            Change
+          </label>
+          <input id="profile-photo" class="sr-only" type="file" accept="image/*" />
+        </div>
+
+        <div class="settings-profile__summary">
+          <h3 class="settings-profile__name" id="profile-name-preview">Your name</h3>
+          <p class="settings-profile__meta" id="profile-email-preview">your@email.com</p>
+          <div class="settings-badges">
+            <span class="settings-badge" id="profile-age-preview">Age: —</span>
+            <span class="settings-badge" id="profile-gender-preview">Gender: —</span>
+            <span class="settings-badge" id="profile-height-preview">Height: —</span>
+          </div>
+        </div>
+      </div>
+
+      <form id="profile-form" class="settings-form-grid" autocomplete="off">
+        <div class="field">
+          <label for="profile-name">Name</label>
+          <input id="profile-name" type="text" placeholder="e.g. Ahmed" />
+        </div>
+
+        <div class="field">
+          <label for="profile-email">Email</label>
+          <input id="profile-email" type="email" placeholder="e.g. ahmed@email.com" />
+        </div>
+
+        <div class="field">
+          <label for="profile-age">Age</label>
+          <input id="profile-age" type="number" min="1" max="120" placeholder="e.g. 24" />
+        </div>
+
+        <div class="field">
+          <label for="profile-gender">Gender</label>
+          <select id="profile-gender">
+            <option value="">Select…</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="profile-height">Height (cm)</label>
+          <input id="profile-height" type="number" min="50" max="260" step="0.1" placeholder="e.g. 175" />
+        </div>
+
+        <div class="field">
+          <label for="profile-weight">Weight (kg)</label>
+          <input id="profile-weight" type="number" min="20" max="400" step="0.1" placeholder="e.g. 82" />
+        </div>
+
+        <div class="field">
+          <label for="profile-activity">Activity level</label>
+          <select id="profile-activity">
+            <option value="1.2">Sedentary (1.2)</option>
+            <option value="1.375">Light (1.375)</option>
+            <option value="1.55">Moderate (1.55)</option>
+            <option value="1.725">Active (1.725)</option>
+            <option value="1.9">Very active (1.9)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="profile-goal">Goal</label>
+          <select id="profile-goal">
+            <option value="maintain">Maintain</option>
+            <option value="lose">Lose weight</option>
+            <option value="gain">Gain muscle</option>
+          </select>
+        </div>
+
+        <div class="settings-actions">
+          <button type="submit" class="btn-primary" style="max-width:220px;">Save profile</button>
+          <p class="settings-note" id="profile-saved" style="display:none;color:#0e904f;margin-top:0.75rem;">Saved.</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="settings-metrics">
+      <div class="settings-metric card">
+        <div class="settings-metric__head">
+          <h3>Start weight</h3>
+          <span class="settings-metric__chip">First saved</span>
+        </div>
+        <div class="field">
+          <label for="weight-start">Weight (kg)</label>
+          <input id="weight-start" type="number" min="20" max="400" step="0.1" placeholder="e.g. 92" />
+        </div>
+        <div class="settings-metric__kcal">
+          <div class="kcal-row"><span>Maintenance (TDEE)</span><strong id="kcal-start-tdee">—</strong></div>
+          <div class="kcal-row"><span>Target for goal</span><strong id="kcal-start-target">—</strong></div>
+        </div>
+      </div>
+
+      <div class="settings-metric card">
+        <div class="settings-metric__head">
+          <h3>Current weight</h3>
+          <span class="settings-metric__chip">Now</span>
+        </div>
+        <div class="field">
+          <label for="weight-current">Weight (kg)</label>
+          <input id="weight-current" type="number" min="20" max="400" step="0.1" placeholder="e.g. 86" />
+        </div>
+        <div class="settings-metric__kcal">
+          <div class="kcal-row"><span>Maintenance (TDEE)</span><strong id="kcal-current-tdee">—</strong></div>
+          <div class="kcal-row"><span>Target for goal</span><strong id="kcal-current-target">—</strong></div>
+        </div>
+      </div>
+
+      <div class="settings-metric card">
+        <div class="settings-metric__head">
+          <h3>Goal weight</h3>
+          <span class="settings-metric__chip">Target</span>
+        </div>
+        <div class="field">
+          <label for="weight-goal">Weight (kg)</label>
+          <input id="weight-goal" type="number" min="20" max="400" step="0.1" placeholder="e.g. 78" />
+        </div>
+        <div class="settings-metric__kcal">
+          <div class="kcal-row"><span>Maintenance (TDEE)</span><strong id="kcal-goal-tdee">—</strong></div>
+          <div class="kcal-row"><span>Target for goal</span><strong id="kcal-goal-target">—</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1rem;">
+      <h3 style="font-size:0.95rem;margin-bottom:0.8rem;">Security</h3>
+      <form id="password-form" class="settings-form-grid" autocomplete="off">
+        <div class="field">
+          <label for="current-password">Current password</label>
+          <input id="current-password" type="password" placeholder="Current password" />
+        </div>
+        <div class="field">
+          <label for="new-password">New password</label>
+          <input id="new-password" type="password" minlength="6" placeholder="New password (min 6 chars)" />
+        </div>
+        <div class="settings-actions">
+          <button type="submit" class="btn-primary" style="max-width:260px;">Change password</button>
+          <p class="settings-note" id="password-note" style="display:none;margin-top:0.75rem;"></p>
+        </div>
+      </form>
+
+      <div class="settings-actions" style="margin-top:0.75rem;">
+        <button id="logout-btn" type="button" class="btn-primary" style="max-width:260px;background:linear-gradient(135deg,#a6273f,#d6405f);">Logout</button>
+      </div>
+      <div class="field" style="margin-top:0.75rem;max-width:320px;">
+        <label for="delete-password">Password required to delete account</label>
+        <input id="delete-password" type="password" placeholder="Enter current password" />
+        <p class="settings-note" id="delete-note" style="display:none;margin-top:0.5rem;"></p>
+      </div>
+      <div class="settings-actions" style="margin-top:0.75rem;">
+        <button id="delete-account-btn" type="button" class="btn-primary" style="max-width:260px;background:linear-gradient(135deg,#7b1f1f,#c93030);">Delete account</button>
+      </div>
+    </section>
+   </main>
+   </div>
+</div>
+<script src="../assest/js/auth.js"></script>
+<script src="../assest/js/nav.js"></script>
+<script src="../assest/js/settings.js"></script>
+</body>
+</html>
